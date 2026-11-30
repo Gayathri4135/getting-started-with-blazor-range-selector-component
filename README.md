@@ -2,7 +2,7 @@
 
 ## Overview
 
-This sample demonstrates the Syncfusion [Blazor Range Selector](https://www.syncfusion.com/blazor-components/blazor-range-slider) component in a hosted Blazor WebAssembly application. The implementation uses the `SfRangeNavigator` component to visualize stock price data and enable interactive date-range selection. Users can focus on a specific portion of a larger dataset by selecting a range directly within the navigator. The sample also illustrates tooltip configuration, area-series rendering, and customization of grid and tick lines.
+This sample demonstrates the Syncfusion [Blazor Range Selector](https://www.syncfusion.com/blazor-components/blazor-range-selector) component in a hosted Blazor WebAssembly application. The implementation uses the `SfRangeNavigator` component to visualize stock price data and enable interactive date-range selection. Users can focus on a specific portion of a larger dataset by selecting a range directly within the navigator. The sample also illustrates tooltip configuration, area-series rendering, and customization of grid and tick lines.
 
 ## Key Features
 
@@ -74,7 +74,7 @@ dotnet run
 
 - For general product questions, visit the [Syncfusion Community Forum](https://www.syncfusion.com/forums) or [Syncfusion Support](https://www.syncfusion.com/support).
 - To report an issue specific to this sample, open a GitHub issue in this repository.
-- For implementation details, see the [relevant official Syncfusion documentation](https://blazor.syncfusion.com/documentation/range-slider/getting-started).
+- For implementation details, see the [relevant official Syncfusion documentation](https://help.syncfusion.com/chart-sdk/blazor/range-selector/getting-started).
 
 ## License
 
